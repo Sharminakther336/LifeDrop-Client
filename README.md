@@ -1,6 +1,6 @@
 # LifeDrop — Blood Donation Application
 
-**Live Site:** (deploy er por ekhane live link bosbe)
+**Live Site:** (https://lifedrop-client.netlify.app)
 **Client Repository:** https://github.com/Sharminakther336/LifeDrop-Client
 **Server Repository:** https://github.com/Sharminakther336/LifeDrop-Server
 
